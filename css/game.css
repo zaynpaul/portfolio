@@ -1,0 +1,14 @@
+#hud{display:none}
+:root.game{--bg:#17123a;--card:#241c57;--ink:#f4f1ff;--muted:#c3bbed;--line:#6154b8;--accent:#ffd23f;--on:#17123a}
+.game h1,.game h2,.game .brand,.game #hud{font-family:"Press Start 2P",monospace}
+.game h1{font-size:clamp(1.6rem,5vw,2.8rem);line-height:1.4;letter-spacing:0}
+.game h2{font-size:1rem;line-height:1.7;color:var(--accent)}
+.game .brand{font-size:.75rem}
+.game .btn,.game .hero img,.game input,.game textarea,.game .certs button{border:3px solid var(--line);border-radius:0}
+.game .btn{box-shadow:4px 4px 0 #000}
+.game .btn:active{transform:translate(4px,4px);box-shadow:none}
+.game .btn.primary{border-color:#000}
+.game article{border:3px solid var(--line);background:var(--card);padding:1.2rem}
+.game #hud{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:center;position:fixed;inset:auto 0 0 0;z-index:6;padding:.8rem;background:#000;color:#fff;font-size:.6rem}
+.game #xp{width:140px;height:14px;accent-color:#ffd23f}
+.game footer{padding-bottom:6rem}
