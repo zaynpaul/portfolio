@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Jhon Paul Duro, web developer and BSIT student at Caraga State University.">
+<title>Jhon Paul Duro | Web Developer</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Jhon Paul Duro</a>
+    <button id="menuBtn" class="btn small" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+      <button id="gameBtn" class="btn small" type="button" aria-pressed="false">Game mode</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="wrap hero">
+    <div>
+      <h1>Jhon Paul Duro</h1>
+      <p class="role">Web Developer</p>
+      <p class="lead">I build clean, responsive websites and the databases behind them.</p>
+      <p class="actions">
+        <a class="btn primary" href="#projects">View my projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </p>
+    </div>
+    <img src="images/myprofilephoto.png" alt="Portrait of Jhon Paul Duro" width="720" height="720">
+  </section>
+
+  <section id="about" class="wrap row">
+    <h2>About me</h2>
+    <div>
+      <p>I’m a BS Information Technology student at Caraga State University and an aspiring web developer based in Butuan City. I enjoy turning ideas into websites that are simple to use and work well on any screen.</p>
+      <p>My focus is front-end development with JavaScript and modern frameworks, supported by hands-on practice with PostgreSQL and Supabase. I like writing reusable components, paying attention to details, and learning new tools as I go.</p>
+      <h3>Education</h3>
+      <p><strong>BS Information Technology</strong><br>Caraga State University, 2024 to present</p>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap row">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Frontend</dt><dd>HTML, CSS, JavaScript, Vue.js, Nuxt.js, React + Vite, Tailwind CSS</dd>
+      <dt>Backend and database</dt><dd>Node.js, Python, PostgreSQL (views, roles and permissions), Supabase</dd>
+      <dt>DevOps and cloud</dt><dd>GitHub Actions, AWS</dd>
+      <dt>AI-assisted development</dt><dd>Claude Code, prompt engineering</dd>
+      <dt>Practices</dt><dd>Reusable components, responsive web design</dd>
+      <dt>Soft skills</dt><dd>Teamwork and collaboration, communication and presentation, problem-solving, time management, adaptability, willingness to learn, attention to detail</dd>
+    </dl>
+  </section>
+
+  <section id="projects" class="wrap row">
+    <h2>Projects and experience</h2>
+    <div>
+      <article>
+        <h3>Personal portfolio website</h3>
+        <p class="meta">HTML, CSS, JavaScript</p>
+        <p>Designed and built this responsive site, including a mobile menu, a game mode, a certificate viewer, and contact form validation.</p>
+      </article>
+      <article>
+        <h3>Student information website</h3>
+        <p class="meta">Nuxt 4, Tailwind CSS</p>
+        <p>Built a school activity website from reusable components for the header, footer, buttons, and student and information cards.</p>
+      </article>
+      <article>
+        <h3>Hiding sensitive data with database views</h3>
+        <p class="meta">PostgreSQL, group laboratory activity</p>
+        <p>Worked with a three-member group on using views, roles, and grants to limit who can see sensitive enrollment data.</p>
+      </article>
+      <article>
+        <h3>Remote Procedure Call presentation</h3>
+        <p class="meta">Supabase, group presentation</p>
+        <p>Helped explain how a client calls a function on a server, with a demo of a PostgreSQL function called through Supabase.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="certificates" class="wrap row">
+    <h2>Certificates</h2>
+    <ul class="certs">
+      <li><button type="button" data-img="images/cert-html.jpg"><img src="images/cert-html.jpg" alt="" loading="lazy"><strong>Introduction to HTML</strong><span>Sololearn, 29 September 2026</span></button></li>
+      <li><button type="button" data-img="images/cert-css.jpg"><img src="images/cert-css.jpg" alt="" loading="lazy"><strong>Introduction to CSS</strong><span>Sololearn, 3 October 2026</span></button></li>
+      <li><button type="button" data-img="images/cert-javascript.jpg"><img src="images/cert-javascript.jpg" alt="" loading="lazy"><strong>Introduction to JavaScript</strong><span>Sololearn, 6 October 2026</span></button></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="wrap row">
+    <h2>Contact</h2>
+    <div>
+      <ul class="plain">
+        <li>Email: <a href="mailto:jpduro0608@gmail.com">jpduro0608@gmail.com</a></li>
+        <li>Phone: <a href="tel:+639703971406">0970 397 1406</a></li>
+        <li>GitHub: <a href="https://github.com/zaynpaul" target="_blank" rel="noopener">github.com/zaynpaul</a></li>
+        <li>Address: P-1 Maug, Butuan City</li>
+      </ul>
+      <form id="form" novalidate>
+        <label>Name<input name="name" autocomplete="name"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Message<textarea name="message" rows="5"></textarea></label>
+        <button class="btn primary">Open email draft</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© <span id="year">2026</span> Jhon Paul Duro</footer>
+
+<aside id="hud" hidden>
+  <span id="level">Level 1</span>
+  <progress id="xp" max="6" value="0">0 of 6 sections</progress>
+  <span id="quest" role="status">Quest: explore every section</span>
+</aside>
+
+<dialog id="viewer">
+  <button class="btn small" type="button" id="closeBtn">Close</button>
+  <img id="viewerImg" src="data:," alt="Certificate">
+</dialog>
+<script src="js/script.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
