@@ -58,6 +58,9 @@ dialog .btn{margin:0 0 .8rem auto;display:block}
 .cc-btn{display:flex;align-items:center;justify-content:center;height:2.8rem;font:500 1rem "Schibsted Grotesk",system-ui,sans-serif;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:8px;cursor:pointer}
 .cc-btn:hover{border-color:var(--accent)}
 .cc-btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.cc{background:var(--card)}
+.cc-btn{background:var(--card);color:var(--ink)}
+.cc-btn.main{background:var(--accent);border-color:var(--accent);color:var(--on)}
 @media (max-width:640px){
   .cc{padding:1.4rem}
   .cc-list li{grid-template-columns:auto 1fr}
