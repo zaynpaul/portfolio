@@ -47,6 +47,22 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted)}
 dialog{margin:auto;width:min(900px,94vw);padding:1rem;border:0;border-radius:10px;background:var(--card)}
 dialog::backdrop{background:rgb(0 0 0/.7)}
 dialog .btn{margin:0 0 .8rem auto;display:block}
+.cc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2rem;box-shadow:0 10px 30px rgb(20 35 59/.07);margin-bottom:1.5rem}
+.cc h3{font-size:1.3rem}
+.cc-note{color:var(--muted);margin:.2rem 0 1.4rem}
+.cc-list{display:grid;gap:1rem;list-style:none;overflow-wrap:anywhere}
+.cc-list li{display:grid;grid-template-columns:auto 1fr 170px;align-items:center;gap:.9rem}
+.cc-ico{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:rgb(29 78 216/.09);color:var(--accent)}
+.cc-list small{display:block;color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.2}
+.cc-list a:not(.cc-btn){text-decoration:none;font-weight:500}
+.cc-btn{display:flex;align-items:center;justify-content:center;height:2.8rem;font:500 1rem "Schibsted Grotesk",system-ui,sans-serif;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.cc-btn:hover{border-color:var(--accent)}
+.cc-btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (max-width:640px){
+  .cc{padding:1.4rem}
+  .cc-list li{grid-template-columns:auto 1fr}
+  .cc-btn{grid-column:1 / -1}
+}
 @media (max-width:760px){
   #menuBtn{display:block}
   nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding-top:1rem}
